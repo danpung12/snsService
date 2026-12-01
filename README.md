@@ -47,8 +47,8 @@ LeeSNS는 비로그인 우선형 공개 SNS 입니다.
 
 ```bash
 # Repository clone
-git clone https://github.com/Voluntain-SKKU/Voluntain-2nd.git
-cd Voluntain-2nd
+git clone https://github.com/danpung12/snsService.git
+cd snsService
 ```
 
 #### Backend 실행 ⚙️
@@ -79,7 +79,7 @@ Frontend는 기본적으로 `http://localhost:3000`에서 실행됩니다.
 
 [![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Voluntain-SKKU/Voluntain-2nd)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/danpung12/snsService)
 
 ### Config ⚙️
 
