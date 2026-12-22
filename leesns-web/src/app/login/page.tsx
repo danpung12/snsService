@@ -4,7 +4,7 @@ import logo from "@/assets/logo.png";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useLogin } from "@/hooks/use-auth";
-import { BACKEND_URL } from "@/lib/api_url";
+import { API_URL } from "@/lib/api_url";
 import { ArrowLeft, ArrowRight, LockKeyhole, Mail } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -50,7 +50,7 @@ export default function LogInPage() {
   };
 
   const handleGoogleLogin = () => {
-    window.location.href = `${BACKEND_URL}/auth/google`;
+    window.location.href = `${API_URL}/auth/google`;
   };
 
   return (
